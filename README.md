@@ -1,2 +1,0 @@
-# adeddd
-my first project 
